@@ -2,7 +2,7 @@
 
 An interactive sales analytics dashboard built in Excel (.xlsm) that turns 1,200 raw orders into clear business insights. It covers data cleaning, calculated columns, KPI analysis, pivot tables and slicer-driven charts, plus a one-click VBA macro that refreshes the dashboard and exports it to a dated PDF report.
 
-![Sales Dashboard](images/dashboard.png)
+![Sales Dashboard](https://github.com/neetesh-rajpoot-18/excel-sales-analytics-dashboard/blob/main/Excel_Sales_Analytics_Dashboard.png)
 
 ## Headline Numbers
 
