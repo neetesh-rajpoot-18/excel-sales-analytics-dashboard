@@ -9,7 +9,7 @@ An interactive sales analytics dashboard built in Excel (.xlsm) that turns 1,200
 | Metric | Value |
 |---|---|
 | Total Revenue | ₹ 1,42,17,389 (₹14.22M) |
-| Total Profit | ₹ 38,93,394 (₹3.89M) |
+| Total Profit | ₹ 38,94,714 (₹3.89M) |
 | Total Orders | 1,200 |
 | Profit Margin | 27.39% |
 | Period | Jan 2025 – Nov 2026 |
